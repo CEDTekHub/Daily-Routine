@@ -1,0 +1,38 @@
+{
+  "recordings_supplied": false,
+  "locale": "en-US",
+  "phrases": {
+    "0": {
+      "path": "assets/audio/repair/get-up.mp3",
+      "note": "Add a natural American English recording at this path to replace the browser voice."
+    },
+    "1": {
+      "path": "assets/audio/repair/have-breakfast.mp3",
+      "note": "Add a natural American English recording at this path to replace the browser voice."
+    },
+    "2": {
+      "path": "assets/audio/repair/go-to-school.mp3",
+      "note": "Add a natural American English recording at this path to replace the browser voice."
+    },
+    "3": {
+      "path": "assets/audio/repair/have-lunch.mp3",
+      "note": "Add a natural American English recording at this path to replace the browser voice."
+    },
+    "4": {
+      "path": "assets/audio/repair/go-home.mp3",
+      "note": "Add a natural American English recording at this path to replace the browser voice."
+    },
+    "5": {
+      "path": "assets/audio/repair/have-dinner.mp3",
+      "note": "Add a natural American English recording at this path to replace the browser voice."
+    },
+    "6": {
+      "path": "assets/audio/repair/do-my-homework.mp3",
+      "note": "Add a natural American English recording at this path to replace the browser voice."
+    },
+    "7": {
+      "path": "assets/audio/repair/go-to-bed.mp3",
+      "note": "Add a natural American English recording at this path to replace the browser voice."
+    }
+  }
+}

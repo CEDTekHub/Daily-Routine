@@ -1,0 +1,11 @@
+{
+  "status": "recordings-not-supplied; browser en-US speech fallback",
+  "get up": "assets/audio/get-up.mp3",
+  "have breakfast": "assets/audio/have-breakfast.mp3",
+  "go to school": "assets/audio/go-to-school.mp3",
+  "have lunch": "assets/audio/have-lunch.mp3",
+  "go home": "assets/audio/go-home.mp3",
+  "have dinner": "assets/audio/have-dinner.mp3",
+  "do my homework": "assets/audio/do-my-homework.mp3",
+  "go to bed": "assets/audio/go-to-bed.mp3"
+}

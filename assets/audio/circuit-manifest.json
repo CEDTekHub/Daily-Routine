@@ -1,0 +1,4 @@
+{
+  "status": "No American English recordings were supplied; Listen tries a matching assets/audio/circuit/ recording and falls back to browser en-US voice.",
+  "filename_pattern": "model-<level>-<routine>-<person>-<HHMM>.mp3"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "No recordings supplied; browser en-US speech fallback.",
+  "sentences": {
+    "get-up": "assets/audio/clock/get-up-0630.mp3",
+    "have-breakfast": "assets/audio/clock/have-breakfast-0645.mp3",
+    "go-to-school": "assets/audio/clock/go-to-school-0715.mp3",
+    "have-lunch": "assets/audio/clock/have-lunch-1200.mp3",
+    "go-home": "assets/audio/clock/go-home-1615.mp3",
+    "have-dinner": "assets/audio/clock/have-dinner-1830.mp3",
+    "do-my-homework": "assets/audio/clock/do-my-homework-2030.mp3",
+    "go-to-bed": "assets/audio/clock/go-to-bed-2100.mp3"
+  }
+}
